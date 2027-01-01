@@ -268,7 +268,7 @@ test("badge : « Identité vérifiée ✓ » (vert) / « Identité non vérifié
   assert.equal(b.children[0].tagName, "SUMMARY");
   assert.equal(b.children[0].textContent, "Identité vérifiée ✓");
   assert.ok(textes.includes(ok.empreinte));
-  assert.ok(textes.includes("26 décembre 2026") && textes.includes("31 mars 2027"), textes.join(" | "));
+  assert.ok(textes.includes("1 janvier 2027") && textes.includes("31 mars 2027"), textes.join(" | "));
   const en = badgeIdentite(doc, ok, "en");
   assert.equal(en.children[0].textContent, "Identity verified ✓");
   assert.ok(doc.tous(en).some((e) => e.textContent === "31 March 2027"));

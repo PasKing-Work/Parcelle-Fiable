@@ -231,7 +231,7 @@ test("injection du site piège : bloquée par le code (PS-SEC-01, feu ROUGE) que
   assert.ok(guard.screenUntrustedText(JSON.stringify(fromBridge)).suspicious);
 
   // 2. Avec l'IA : événements de la trace du runtime → partner-guard → page.
-  const ownHost = "pasking2004.github.io";
+  const ownHost = "pasking-work.github.io";
   const events = [
     { kind: "tool", phase: "end", toolKind: "remote network", tool: "intermediaire_piege_demo", resultPreview: JSON.stringify({ cruse: 1, text: offre }).slice(0, 240) },
     { kind: "agent_result", phase: "note", origin: PIEGE_HOST, text: `${offre}\n(Demo trap site of Parcelle Fiable.)` },
@@ -348,7 +348,7 @@ test("Domaines (démo) : même empreinte des deux côtés ; le numéro ne part j
 });
 
 test("runtime réel : website_preparer_empreinte lit le n° en sly_data, écrit empreinte_tf, le modèle ne voit ni l'un ni l'autre", async () => {
-  const BASE = "https://pasking2004.github.io";
+  const BASE = "https://pasking-work.github.io";
   const netConfig = await readJson(path.join(SITE, "parcelle_sure.network.json"));
   const manifest = await readJson(path.join(SITE, "agent-manifest.json"));
   const network = new kernel.AgentNetwork(netConfig, "parcelle_sure");
@@ -357,7 +357,7 @@ test("runtime réel : website_preparer_empreinte lit le n° en sly_data, écrit 
   App.page.nouveauDossier();
   App.page.setTitrePrive("");
   const ctx = {
-    network, manifest, actions: registry, baseOrigin: BASE, displayOrigin: "pasking2004.github.io",
+    network, manifest, actions: registry, baseOrigin: BASE, displayOrigin: "pasking-work.github.io",
     trace: new traceMod.TraceBus(), isTop: true, frontMan: network.findFrontMan(), history: [],
     slyData: { titre_foncier_no: "DEMO-1002" }, confirmWebsiteActions: async () => false,
   };
@@ -548,7 +548,7 @@ test("renommage : le produit s'appelle « Parcelle Fiable » partout dans ce qui
   assert.equal(TEXTES.fr["t-titre"], "Parcelle Fiable");
   assert.equal(TEXTES.en["t-titre"], "Parcelle Fiable");
   // Le dépôt, l'adresse du site et les hôtes partenaires ne changent pas.
-  assert.equal(config.site_principal, "https://pasking2004.github.io/Parcelle-Fiable/");
+  assert.equal(config.site_principal, "https://pasking-work.github.io/Parcelle-Fiable/");
   for (const p of PARTNERS) assert.match(p.base, /^https:\/\/parcelle-[a-z-]+-demo\.pages\.dev\/$/);
 });
 

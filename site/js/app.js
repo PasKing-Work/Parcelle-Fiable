@@ -108,7 +108,7 @@ export class App {
       partenaires: PARTENAIRES.map((p) => ({ id: p.id, nom: this.lang === "en" ? p.libelle_en : p.libelle, page: p.page, fiche_identite: p.identite, fiche_signee: p.fiche_signee, ...this.partenaires[p.id], identite: this.resumeIdentite(p.id) })),
       consentements: this.consentements.map((c) => ({ ...c })),
       recu: this.recu ? { sha256: this.recu.sha256, horodatage: this.recu.horodatage } : null,
-      liens: { site: SITE_PRINCIPAL, regles: "https://github.com/PasKing2004/Parcelle-Fiable/tree/main/rules" },
+      liens: { site: SITE_PRINCIPAL, regles: "https://github.com/PasKing-Work/Parcelle-Fiable/tree/main/rules" },
       ce_site_ne_peut_pas: NE_PEUT_PAS,
       avertissement: RULESET.disclaimer[this.lang],
     };

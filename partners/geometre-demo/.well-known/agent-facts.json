@@ -69,22 +69,22 @@
       "network_json_sha256": "0512fbd99e6b28de7566f8487b38f323bef3bb7721bc12d7940ccfdafa485c05"
     },
     "publisher": {
-      "name": "Pascal N'teundjeu (PasKing2004)",
+      "name": "Pascal N'teundjeu (PasKing-Work)",
       "project": "Parcelle Fiable",
-      "repository": "https://github.com/PasKing2004/Parcelle-Fiable"
+      "repository": "https://github.com/PasKing-Work/Parcelle-Fiable"
     },
     "license": "Code MIT; rules CC BY 4.0",
     "version": "1.0.0",
-    "issued_at": "2026-12-26T00:00:00Z",
+    "issued_at": "2027-01-01T12:41:37Z",
     "expires_at": "2027-03-31T23:59:59Z"
   },
   "signature": {
     "alg": "Ed25519",
-    "key_id": "ed25519:c33e315e4a91afdb",
-    "public_key": "XPhUO5mYrmjZzpzDzutkx66_hmYsHzy5XyxUMCzOUkE",
+    "key_id": "ed25519:0c8fedb6ed99a820",
+    "public_key": "PCvK2nf9C3bMIkFx3WXZhBEwMFN_WQWQHze9smDPFr8",
     "canonicalization": "UTF-8 JSON of agent_facts, object keys sorted at every level, no whitespace",
     "signed_field": "agent_facts",
-    "value": "gtMWuopEC5A3QyEZmcVlcJ4EDMG9UQykW3TkproMaKZODO0euZ_hQs3oKDKJXu-R3oHjeFAj_02BBQTYu-1hBw"
+    "value": "8oxfsHdpOqeMj3nhrJLeRn5Nn0i8NE4qSlHCp6N63ZIkvdp2YYKkGbMPgYw1FBHyGler09ds9koEfYFauSE1BQ"
   },
   "trust_note": "Do not trust public_key on its own: a verifier must compare it with the key it already holds for this origin (Parcelle Fiable: config/partners.json)."
 }

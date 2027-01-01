@@ -1,7 +1,7 @@
 # Parcelle Fiable — Spécification technique v2
 
 *Check Before You Buy Land in Mali* · Open Agentic Web Challenge (Cognizant, Devpost) · date limite : **11/01/2027 08:00 PT = 16:00 à Bamako (GMT)**
-Version 2 du 23/12/2026 (Phase 2 : site principal, partenaires de démo, build, déploiement) · auteur : Pascal N'teundjeu (PasKing2004) · dépôt : https://github.com/PasKing2004/Parcelle-Fiable
+Version 2 du 23/12/2026 (Phase 2 : site principal, partenaires de démo, build, déploiement) · auteur : Pascal N'teundjeu (PasKing-Work) · dépôt : https://github.com/PasKing-Work/Parcelle-Fiable
 
 > Ce n'est pas un avis juridique. Les sites partenaires « Domaines et Cadastre (démo) », « Notaire (démo) », « Géomètre (démo) » et « Intermédiaire (démo piège) » sont des **simulations** avec des données synthétiques étiquetées.
 
@@ -36,7 +36,7 @@ flowchart LR
   RT -- "carte de consentement ✔" --> GEO["Géomètre (démo)<br/>origine C"]
   RT -- "carte de consentement ✔" --> TRAP["Intermédiaire (démo piège)<br/>origine D"]
   TRAP -. "injection bloquée par le code" .-> GUARD
-  subgraph GH["GitHub Pages : pasking2004.github.io/Parcelle-Fiable/"]
+  subgraph GH["GitHub Pages : pasking-work.github.io/Parcelle-Fiable/"]
     MAN["agent-manifest.json<br/>parcelle_sure.network.json<br/>links.json, site-actions.js, bridge/"]
   end
   UI -. "chargé depuis" .-> GH
@@ -209,7 +209,7 @@ Mode sans clé : le **formulaire** de la page appelle directement le moteur (auc
 
 | Rôle | Option recommandée | Vérifié |
 |---|---|---|
-| Site principal | **GitHub Pages** du dépôt, publié par GitHub Actions depuis `site/` → `https://pasking2004.github.io/Parcelle-Fiable/` | GitHub Free inclut Pages pour les dépôts publics (docs.github.com, « GitHub's plans ») ; en-tête CORS `*` constaté sur deux sites github.io |
+| Site principal | **GitHub Pages** du dépôt, publié par GitHub Actions depuis `site/` → `https://pasking-work.github.io/Parcelle-Fiable/` | GitHub Free inclut Pages pour les dépôts publics (docs.github.com, « GitHub's plans ») ; en-tête CORS `*` constaté sur deux sites github.io |
 | 4 partenaires | **Cloudflare Pages**, 4 projets (un par dossier `partners/*`) → 4 sous-domaines `*.pages.dev` = 4 origines distinctes. Ex. `parcelle-domaines-demo.pages.dev` (noms à confirmer à la création) | Plan Free : 500 builds/mois, 100 projets, 20 000 fichiers/site (developers.cloudflare.com/pages/platform/limits) ; « Start building for free — no credit card required » (cloudflare.com/plans) ; CORS `*` constaté sur jeonse-guard.pages.dev |
 | Plan B | **Organisation GitHub gratuite** (ex. `parcelle-sure-demo`) → `https://parcelle-sure-demo.github.io/<partenaire>/` ; une organisation par partenaire pour des origines distinctes, ou une seule avec des chemins séparés (accepté par la FAQ du 17/12, mais une seule carte « toujours autoriser » couvrirait les 3) | GitHub Free for organizations : dépôts publics illimités, Pages inclus |
 

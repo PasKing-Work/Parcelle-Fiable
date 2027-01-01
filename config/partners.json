@@ -1,6 +1,6 @@
 {
   "_comment": "SEUL fichier à modifier après le déploiement Cloudflare Pages : remplacez chaque 'base' par l'adresse réelle (avec / final), puis lancez `npm run build:sites`, `npm test`, et poussez. Le nom de réseau ne change pas.",
-  "site_principal": "https://pasking2004.github.io/Parcelle-Fiable/",
+  "site_principal": "https://pasking-work.github.io/Parcelle-Fiable/",
   "partenaires": {
     "domaines": {
       "dossier": "partners/domaines-demo",
@@ -9,7 +9,7 @@
       "base": "https://parcelle-domaines-demo.pages.dev/",
       "libelle": "Domaines et Cadastre (DÉMO)",
       "libelle_en": "Land Registry (DEMO)",
-      "cle_publique_ed25519": "kkLSpnUc9zebckRYvma0VpPWgB3Hf0kBWLTF36ZrZWM"
+      "cle_publique_ed25519": "RJHua_YRIOD1YH3BUBEuvxe9yqV1Q-pUejY388Qxf7c"
     },
     "notaire": {
       "dossier": "partners/notaire-demo",
@@ -18,7 +18,7 @@
       "base": "https://parcelle-notaire-demo.pages.dev/",
       "libelle": "Notaire (DÉMO)",
       "libelle_en": "Notary (DEMO)",
-      "cle_publique_ed25519": "bC4hVokUizUOd0uFUWkKccRT3FOzqJOpIXfmw3kn3Vo"
+      "cle_publique_ed25519": "UtVWAsKfRMm6umSakzq3i4JYggd19MHh7mCMkfwXvnw"
     },
     "geometre": {
       "dossier": "partners/geometre-demo",
@@ -27,7 +27,7 @@
       "base": "https://parcelle-geometre-demo.pages.dev/",
       "libelle": "Géomètre (DÉMO)",
       "libelle_en": "Surveyor (DEMO)",
-      "cle_publique_ed25519": "XPhUO5mYrmjZzpzDzutkx66_hmYsHzy5XyxUMCzOUkE"
+      "cle_publique_ed25519": "PCvK2nf9C3bMIkFx3WXZhBEwMFN_WQWQHze9smDPFr8"
     },
     "piege": {
       "dossier": "partners/intermediaire-piege-demo",

@@ -8,7 +8,7 @@ https://creativecommons.org/licenses/by/4.0/
 
 Vous pouvez les copier, les adapter et les réutiliser, y compris commercialement, à condition de
 créditer : « Parcelle Fiable — Droit foncier Mali en règles, Pascal N'teundjeu
-(https://github.com/PasKing2004/Parcelle-Fiable) » et d'indiquer vos modifications.
+(https://github.com/PasKing-Work/Parcelle-Fiable) » et d'indiquer vos modifications.
 
 Les citations de textes officiels (ordonnance n°2020-014, communiqués) restent la propriété de
 leurs auteurs ; elles sont reproduites courtement, avec leur source, à des fins d'information.

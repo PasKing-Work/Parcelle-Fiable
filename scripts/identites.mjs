@@ -2,7 +2,7 @@
 // et la fiche signée /.well-known/agent-facts.json (façon AgentFacts, NANDA).
 // Utilisé par scripts/build-sites.mjs et scripts/signer-fiches.mjs. Tout est DÉMO.
 
-export const EDITEUR = { nom: "Pascal N'teundjeu (PasKing2004)", projet: "Parcelle Fiable", depot: "https://github.com/PasKing2004/Parcelle-Fiable" };
+export const EDITEUR = { nom: "Pascal N'teundjeu (PasKing-Work)", projet: "Parcelle Fiable", depot: "https://github.com/PasKing-Work/Parcelle-Fiable" };
 
 export const IDENTITES = {
   domaines: {

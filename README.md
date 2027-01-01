@@ -8,8 +8,8 @@
 
 Entry for the Cognizant **Open Agentic Web Challenge** (Devpost, 2027).
 
-- **Live demo (main site):** https://pasking2004.github.io/Parcelle-Fiable/
-- **Agent network URL:** `https://pasking2004.github.io/Parcelle-Fiable/parcelle_sure` (manifest: `agent-manifest.json`)
+- **Live demo (main site):** https://pasking-work.github.io/Parcelle-Fiable/
+- **Agent network URL:** `https://pasking-work.github.io/Parcelle-Fiable/parcelle_sure` (manifest: `agent-manifest.json`)
 
 ## Status / État
 
@@ -56,7 +56,7 @@ Actions (`site-actions.js`): `get_dossier_state`, `get_regles`, `evaluer_constru
 Requires **Node.js 22** or newer. No dependencies, nothing to install.
 
 ```bash
-git clone https://github.com/PasKing2004/Parcelle-Fiable.git
+git clone https://github.com/PasKing-Work/Parcelle-Fiable.git
 cd Parcelle-Fiable
 npm test               # builds dist/ (main site + 4 partners), then runs every test
 npm run build:sites    # build only → dist/site and dist/partners/<name>
@@ -141,4 +141,4 @@ GitHub Pages sends `Access-Control-Allow-Origin: *` on every file, so other agen
 
 Code: MIT (`LICENSE`). Rules data: CC BY 4.0 (`rules/LICENSE.md`). Vendored runtime and skill: Apache-2.0 (`tools/agentify-website/`).
 
-Built in Bamako by Pascal N'teundjeu (PasKing2004) — civil-engineering student, solo, zero budget, mobile-first.
+Built in Bamako by Pascal N'teundjeu (PasKing-Work) — civil-engineering student, solo, zero budget, mobile-first.
